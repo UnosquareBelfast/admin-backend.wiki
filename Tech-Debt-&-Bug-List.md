@@ -13,6 +13,7 @@
 * Employees have the form to update holidays
 * Updating already approved holidays should go back to pending
 * Add logging
+* https://dev.unosquarebelfast.com/admin/holidays Returns all holidays not just employee holidays
 
 # FRONT END
 * Event Messages not populating in front end
