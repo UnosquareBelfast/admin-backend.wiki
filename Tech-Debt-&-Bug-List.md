@@ -20,8 +20,9 @@
 ### Bug Fixes
 - [ ] Fix bug with authentication token expiring quickly.
 - [ ] Fix inconsistency with admin privileges (Azure and app).
-- [ ] https://dev.unosquarebelfast.com/admin/holidays Returns all holidays not just employee holidays (Find out front end uses of Get /Holiday/
+- [x] https://dev.unosquarebelfast.com/admin/holidays Returns all holidays not just employee holidays (Find out front end uses of Get /Holiday/
 - [x] Updating approved holidays doesn't set it back to unapproved
+- [ ] Validation needs added so employees can't have a contract for the same team twice in the same period.
 
 # FRONT END
 ### Feature Enhancement
