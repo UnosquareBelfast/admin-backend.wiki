@@ -14,6 +14,8 @@
 * Updating already approved holidays should go back to pending
 * Add logging
 * https://dev.unosquarebelfast.com/admin/holidays Returns all holidays not just employee holidays
+* Add functionality for cancelling and updating None holidays (wfh)
+* Add other event types (sick day, Compassionate leave, travel etc)
 
 # FRONT END
 * Event Messages not populating in front end
