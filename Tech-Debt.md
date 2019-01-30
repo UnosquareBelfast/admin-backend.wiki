@@ -14,3 +14,4 @@
 * Updating employee sets total holidays to 0.
 * Employees have the form to update holidays
 * Display half days in the dashboard differently from full days
+* Add Half days logic to front end in the view all holidays and employee holidays modals
