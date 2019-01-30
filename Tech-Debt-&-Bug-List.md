@@ -23,8 +23,11 @@
 * https://dev.unosquarebelfast.com/admin/holidays Returns all holidays not just employee holidays (Find out front end uses of Get /Holiday/
 
 # FRONT END
+### Feature Enhancement
+* Add FE capability to update employee details and promote/revoke admin privileges
+
+### Bug Fixes
 * Event Messages not populating in front end
 * Display half days in the dashboard differently from full days
 * Add Half days logic to front end in the view all holidays and employee holidays modals
-* Add FE capability to update employee details and promote/revoke admin privileges
 * Fix FE bug whereby view all teams (admin function) throws an error if there are no teams. Should just show empty table.
