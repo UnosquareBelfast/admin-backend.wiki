@@ -1,21 +1,26 @@
 # BACK END
+
+### Feature Enhancement
+* Add error messages for 403 responses. Currently impossible to distinguish between admin permission error and expired token error.
+* Implement Public Holidays for future years
+* Employees have the form to update holidays
+* Add logging
+* Add functionality for cancelling and updating None holidays (wfh)
+* Add other event types (sick day, Compassionate leave, travel etc)
+
+### Tech Debt
 * Remove password column from DB.
 * Add unit tests/integration tests.
 * Remove unused view models/dtos
 * Remove total holidays from employee table.
-* Add error messages for 403 responses. Currently impossible to distinguish between admin permission error and expired token error.
 * Use AsQueryable for Holiday Splitting Queries
-* Implement Public Holidays for future years
-* Fix bug with authentication token expiring quickly.
-* Fix inconsistency with admin privileges (Azure and app).
 * Remove new employee form, now handled by Azure.
 * Updating employee sets total holidays to 0.
-* Employees have the form to update holidays
-* Updating already approved holidays should go back to pending
-* Add logging
-* https://dev.unosquarebelfast.com/admin/holidays Returns all holidays not just employee holidays
-* Add functionality for cancelling and updating None holidays (wfh)
-* Add other event types (sick day, Compassionate leave, travel etc)
+
+### Bug Fixes
+* Fix bug with authentication token expiring quickly.
+* Fix inconsistency with admin privileges (Azure and app).
+* https://dev.unosquarebelfast.com/admin/holidays Returns all holidays not just employee holidays (Find out front end uses of Get /Holiday/
 
 # FRONT END
 * Event Messages not populating in front end
