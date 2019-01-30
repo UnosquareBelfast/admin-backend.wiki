@@ -12,6 +12,7 @@
 * Updating employee sets total holidays to 0.
 * Employees have the form to update holidays
 * Updating already approved holidays should go back to pending
+* Add logging
 
 # FRONT END
 * Event Messages not populating in front end
