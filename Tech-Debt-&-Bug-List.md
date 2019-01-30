@@ -11,7 +11,7 @@
 * Remove new employee form, now handled by Azure.
 * Updating employee sets total holidays to 0.
 * Employees have the form to update holidays
-* Updating already approved holidays goes back to pending
+* Updating already approved holidays should go back to pending
 
 # FRONT END
 * Event Messages not populating in front end
