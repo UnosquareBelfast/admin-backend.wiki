@@ -12,4 +12,5 @@
 * Add FE capability to update employee details and promote/revoke admin privileges
 * Remove new employee form, now handled by Azure.
 * Updating employee sets total holidays to 0.
-* Employees have the form
+* Employees have the form to update holidays
+* Display half days in the dashboard differently from full days
