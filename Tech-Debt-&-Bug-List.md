@@ -5,6 +5,7 @@
 - [ ] Implement Public Holidays for future years
 - [ ] Employees have the form to update holidays
 - [ ] Add logging
+- [ ] Refactor Event Controllers to use a single all-purpose controller
 - [ ] Add functionality for cancelling and updating None holidays (wfh)
 - [ ] Add other event types (sick day, Compassionate leave, travel etc)
 
