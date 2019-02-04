@@ -16,7 +16,7 @@
 - [ ] Remove total holidays from employee table.
 - [ ] Use AsQueryable for Holiday Splitting Queries
 - [ ] Remove new employee form, now handled by Azure.
-- [ ] Updating employee sets total holidays to 0.
+- [x] Updating employee sets total holidays to 0.
 - [ ] Remove HalfDay from Event Root level so it only uses EventDate
 
 ### Bug Fixes
